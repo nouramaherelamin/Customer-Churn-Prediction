@@ -542,7 +542,7 @@ The project is built using:
 # 📁 Project Structure
 
 ```text
-Z1-Customer Churn Prediction/
+Customer-Churn-Prediction/
 │
 ├── app.py
 │
@@ -573,13 +573,13 @@ Z1-Customer Churn Prediction/
 ## 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/nouramaherelamin/Customer-Churn-Prediction.git
 ```
 
 ## 2. Open the Project
 
 ```bash
-cd Z1-Customer-Churn-Prediction
+cd Customer-Churn-Prediction
 ```
 
 ## 3. Install Dependencies
